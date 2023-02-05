@@ -80,14 +80,14 @@ Replace X by the correspondent Title ID
 | Yo-Kai Watch 3|US|00040000001D6700|
 
 8. Click on the X folder
-8. Create "romfs" folder
-9. - Click on romfs
-10. Paste your .fa file here
-11. Disconnect your 3DS
-12. Boot your console while holding (Select) to launch the Luma configuration menu
-13. Use the (A) button and the D-Pad to turn on the following: "Enable game patching" (In some cases it may already be enabled. If so, proceed to the next step)
-14. Press (Start) to save and reboot
-15. Your game is randomized! Now you can run the game
+9. Create "romfs" folder
+10. Click on romfs
+11. Paste your .fa file here
+12. Disconnect your 3DS
+13. Boot your console while holding (Select) to launch the Luma configuration menu
+14. Use the (A) button and the D-Pad to turn on the following: "Enable game patching" (In some cases it may already be enabled. If so, proceed to the next step)
+15. Press (Start) to save and reboot
+16. Your game is randomized! Now you can run the game
 
 If your game isn't random after this tutorial, before asking for help on the server check this:
 1. On your X folder you you must have a folder named romfs
