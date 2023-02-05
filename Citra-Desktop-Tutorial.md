@@ -1,14 +1,16 @@
+### Disclaimer
+
 This tutorial is only for the CITRA Desktop citra, if you use a version of Yo-Kai Watch 2, take the Psychic Specter.
 - When a text is between quotation marks it's to focus the text, never put quotation marks in the name of your folder/files
 - when I use the word .fa, I mean the file yw1_a.fa (for YKW1) or yw2_a.fa (for YKW2) or yw_a.fa (for YWK3)
 
-Step 1 
+### Download Stuff
 1. Download [kuriimu-v1.0.15-47d7462b.rar](https://github.com/IcySon55/Kuriimu/releases/download/v1.0.15/kuriimu-v1.0.15-47d7462b.rar)
 2. Download [YKWrandomizer](https://github.com/Tiniifan/YKWrandomizer/releases/download/1.1.0.0/YKWrandomizer.exe)
 3. Download and install Winrar (if you don't have it): https://www.win-rar.com/start.html?&L=0
 4. Now you can extract kuriimu-v1.0.15-47d7462b.rar with winrar, you get 3 applications kuriimu, karameru and kukki and lots of files, we will use this application later
 
-Step 2
+### Dump your game
 1. Run Citra
 2. On Citra do a right Click on your Yo-Kai Watch game and click on "Extract romfs"
 3. Wait... 
@@ -27,14 +29,14 @@ Step 2
 > 4. Run citra
 > 5. On Citra click on "Add new game path" and select your "Rom 3ds" folder. Now citra can load all your roms in the home!
 
-Step 3
+### Extract the .fa content
 1. Run Karameru.exe (from kuriimu-v1.0.15-47d7462b folder)
 2. On Karameru Open your .fa file (from Yo-Kai Watch Random/ExtractedRomFs folder)
 3. On Karameru, in the left side you will be able to see the name of the .fa, do a right click on the name and select "Extract" option
 4. Wait the extract process
 5. When it's done, you can close Karameru. I recommend to make a copy of the extractedromfs folder, it will save your time if you want to do a new random
 
-Step 4
+### Randomize your game
 1. Run YKWrandomizer, if you have a warning from your antivirus, allow the file is a fake positive (the file is 100% clean, if you don't trust me, stop the tutorial)
 2. On YKWrandomizer click on Open and select your extractedromfs ((from Yo-Kai Watch Random/ExtractedRomFs)
 3. Choose your options, all options are explained [here](https://github.com/Tiniifan/YKWrandomizer/wiki/Features)
@@ -43,7 +45,8 @@ Step 4
 5. The random process take almost, if you exceed 5 minutes close the application and retry the tutorial
 6. When it's done the application says "Randomized successful!", you can close the application
 
-Step 5 (ONLY if you have randomized the tribes, legendary and the rarity of yokais otherwise skip this step)
+### Save face_icon.xi
+(ONLY if you have randomized the tribes, legendary and the rarity of yokais otherwise skip this step)
 1. Run Kukki.exe (from kuriimu-v1.0.15-47d7462b folder)
 2. Go to Yo-Kai Watch Random/ExtractedRomFs and click on yw1_a_fa.fa (for YKW1) or yw2_a_fa.fa (for YKW2) or yw_a_fa.fa (for YWK3) folder
 2. Go to /data/menu/face_icon and open face_icon.xi
@@ -51,7 +54,7 @@ Step 5 (ONLY if you have randomized the tribes, legendary and the rarity of yoka
 4. Confirm and click on "File" > "Save"
 6. When it's done close Kukki
 
-Step 6
+### Replace files in .fa
 1. Run Karameru
 2. On Karameru open your .fa file (from Yo-Kai Watch Random/ExtractedRomFs)
 3. On Karameru, in the left side you will be able to see the name of the .fa, do a right click on the name and select "Replace" option
@@ -61,7 +64,7 @@ Step 6
 7. When it's click on "File" > "Save"
 8. Close Karameru
 
-Step 7
+### Patch your games
 1. Copy your .fa file (from Yo-Kai Watch Random/ExtractedRomFs) (Make sure your copy the file and not the folder!!!)
 2. Run Citra
 3. On Citra right click on your Yo-Kai Watch game, and click on "Open mod location"
