@@ -54,7 +54,7 @@ This tutorial is only for the CITRA Android user, if you use a version of Yo-Kai
 4. Confirm and click on "File" > "Save"
 6. When it's done close Kukki
 
-### Replace file in .fa
+### Replace files in .fa
 1. Run Karameru
 2. On Karameru open your .fa file (from Yo-Kai Watch Random/ExtractedRomFs)
 3. On Karameru, in the left side you will be able to see the name of the .fa, do a right click on the name and select "Replace" option
