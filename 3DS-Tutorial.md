@@ -7,7 +7,7 @@ This tutorial is only for the 3DS user, if you use a version of Yo-Kai Watch 2, 
 
 ### Download Stuff
 1. Download [kuriimu-v1.0.15-47d7462b.rar](https://github.com/IcySon55/Kuriimu/releases/download/v1.0.15/kuriimu-v1.0.15-47d7462b.rar)
-2. Download [YKWrandomizer](https://github.com/Tiniifan/YKWrandomizer/releases/download/1.1.0.0/YKWrandomizer.exe)
+2. Download [YKWrandomizer](https://github.com/Tiniifan/YKWrandomizer/releases/download/1.2.0.0/YKWrandomizer.exe)
 3. Download and install Winrar (if you don't have it): https://www.win-rar.com/start.html?&L=0
 4. Now you can extract kuriimu-v1.0.15-47d7462b.rar with winrar, you get 3 applications kuriimu, karameru and kukki and lots of files, we will use this application later
 
