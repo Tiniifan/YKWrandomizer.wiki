@@ -32,9 +32,9 @@
 # Miscellaneous
 | Name   |      Information
 |----------|-------------|
-| Shop |  Randomize all yokai that have a fixed location (like gemnyan) |
-| Treasure Box |    Randomize all the yokai you can battle after scanning them with the watch  |
-| Crank-Kai| Adds an base stat percentage to all boss stats and mini boss |
-| Legendary Yokai |  Randomize all yokai that have a fixed location (like gemnyan) |
-| Given Yokai |    Randomize all the yokai you can battle after scanning them with the watch  |
-| Story| Adds an base stat percentage to all boss stats and mini boss |
+| Shop |  Randomize the contents of the shops (be carefull the old price of the items remains the same) |
+| Treasure Box | Randomize the treasure box (only the boxes not the items on the floor)  |
+| Crank-Kai| Randomize crank-kai rewards for all rooms (items and yokai will be random) |
+| Legendary Yokai |  Randomize legendary yokai (you can randomize the yokai that you need to have to get the legendary) |
+| Given Yokai | random the given yokai, some given yokai can't be random because I don't know how to replace them. This option isn't available for ykw2 |
+| Avoid being blocked in the story | this option allows to replace some yokai asked for quest and some baffle board by Jibayan to avoid being blocked in the story |
