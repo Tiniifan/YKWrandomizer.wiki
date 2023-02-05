@@ -14,4 +14,6 @@ Use the randomizer only for single playing to have fun. Don't bypass the main ut
 
 **Tutorial link**
 
-1. [Citra Desktop](https://github.com/Tiniifan/UltimateGalaxyRandomizer/wiki/Citra-Desktop-Tutorial)
+1. [3DS](https://github.com/Tiniifan/YKWrandomizer/wiki/3DS-Tutorial)
+2. [Citra Android](https://github.com/Tiniifan/YKWrandomizer/wiki/Citra-Android-Tutorial)
+3. [Citra Desktop](https://github.com/Tiniifan/UltimateGalaxyRandomizer/wiki/Citra-Desktop-Tutorial)
