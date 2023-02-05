@@ -1,4 +1,4 @@
-# Yokai Feature
+### Yokai Feature
 | Name   |      Information
 |----------|-------------|
 | Yokai Tribe |  Changes the tribe |
@@ -22,14 +22,14 @@
 | Scale Experience |    reduce the experience to avoid earning too much money when you beat a yokai   |
 | Randomize Yo-Communuty | change the assignment of the yokai (like it is a treasure yokai, it is a diva yokai) |
 
-# Wild Area
+### Wild Area
 | Name   |      Information
 |----------|-------------|
 | Static Yokai |  Randomize all yokai that have a fixed location (like gemnyan) |
 | Wild Yokai |    Randomize all the yokai you can battle after scanning them with the watch  |
 | Boss Base Stat| Adds an base stat percentage to all boss stats and mini boss |
 
-# Miscellaneous
+### Miscellaneous
 | Name   |      Information
 |----------|-------------|
 | Shop |  Randomize the contents of the shops (be carefull the old price of the items remains the same) |
