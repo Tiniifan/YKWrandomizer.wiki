@@ -1,4 +1,4 @@
-# Disclaimer
+### Disclaimer
 This tutorial is only for the CITRA Android user, if you use a version of Yo-Kai Watch 2, take the Psychic Specter.
 - When a text is between quotation marks it's to focus the text, never put quotation marks in the name of your folder/files
 - when I use the word .fa, I mean the file yw1_a.fa (for YKW1) or yw2_a.fa (for YKW2) or yw_a.fa (for YWK3)
