@@ -4,6 +4,7 @@ Here you will find the tutorial to use the application, randomize and play.
 To start the guide you must checked requirements or you will not be able to randomize Yo-Kai Watch.
 - Have a 3ds hacked or Citra (Desktop or Android)
 - A computer (Windows is recommended!!!)
+- A compatible Yo-Kai Watch game installed on your 3ds or Citra
 
 **Disclaimer**
 
