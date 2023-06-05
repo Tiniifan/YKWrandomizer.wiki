@@ -13,7 +13,7 @@ This tutorial is only for the 3DS user, if you use a version of Yo-Kai Watch 2, 
 4. Extract the whole kuriimu-v1.0.15-47d7462b.rar archive with winrar, you get 3 applications kuriimu, karameru and kukki and lots of files (**leave the applications in their folder**, otherwise you'll get an error later). We will use this application later
 5. Extract the whole YKWrandomizer.zip archive with winrar, you get 2 files YKWrandomizer.exe and EndianBitConverter.dll. (**don't move YKWrandomizer.exe without EndianBitConverter.dll**, if YKWrandomizer.exe isn't in the same folder as EndianBitConverter.dll you'll get an error**). We will use this application later
 
-### Dump your game
+### Step 2: Dump your game
 1. There are several methods to dump your 3ds game, in this tutorial I will use the method with GodMod9 so make sure you have GodMod9, if you don't have GodMod9 search on google/youtube how to get it. You can also dump your game with citra, see step 2 of citra method
 2. Open this link https://gist.github.com/PixelSergey/73d0a4bc1437dbaa53a1d1ce849fdda1
 3. Follow "Extracting RomFS from a 3DS game cartrige" If you have the cartrige of your Yo-Kai Watch game or "Extracting RomFS from an installed title"
@@ -44,7 +44,7 @@ If you have your Yo-Kai Watch game installed on your 3ds
 8. When it's done, the randomizer will ask you if you want to save the output result of your random as .txt you can choose yes or no (an output file is the file containing all the information from your random, so you can find out the rank of a yokai, ... The Yo-Kai names depend on the language .fa you've chosen, except for Yo-Kai Watch 1, yokai don't have names in the output, it's a known bug)
 6. When you have or have not saved the random result as .txt close the randomizer
 
-### Patch your game
+### Step 4: Patch your game
 1. 
 	- if you are on Yo-Kai Watch (1) 
 		- if you chose to overwrite copy yw1_a.fa (from Yo-Kai Watch Random/ExtractedRomFs)
