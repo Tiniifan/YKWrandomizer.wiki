@@ -8,12 +8,11 @@ This tutorial is only for the CITRA Desktop citra, if you use a version of Yo-Ka
 ![image](https://github.com/Tiniifan/YKWrandomizer/assets/30804632/d4a6b61d-ca69-412e-97eb-38551318a194)
 
 
-### Step 1: Download Stuff
+### Step 1 Download Stuff
 1. Download [kuriimu-v1.0.15-47d7462b.rar](https://github.com/IcySon55/Kuriimu/releases/download/v1.0.15/kuriimu-v1.0.15-47d7462b.rar)
 2. Download [YKWrandomizer](https://github.com/Tiniifan/YKWrandomizer/releases/download/1.4.0.0/YKWrandomizer.zip)
 3. Download and install Winrar (if you don't have it): https://www.win-rar.com/start.html?&L=0
-4. Extract the whole kuriimu-v1.0.15-47d7462b.rar archive with winrar, you get 3 applications kuriimu, karameru and kukki and lots of files (**leave the applications in their folder**, otherwise you'll get an error later). We will use this application later
-5. Extract the whole YKWrandomizer.zip archive with winrar, you get 2 files YKWrandomizer.exe and EndianBitConverter.dll. (**don't move YKWrandomizer.exe without EndianBitConverter.dll**, if YKWrandomizer.exe isn't in the same folder as EndianBitConverter.dll you'll get an error**). We will use this application later
+4. Extract the whole YKWrandomizer.zip archive with winrar, you get 2 files YKWrandomizer.exe and EndianBitConverter.dll. (**don't move YKWrandomizer.exe without EndianBitConverter.dll**, if YKWrandomizer.exe isn't in the same folder as EndianBitConverter.dll you'll get an error**). We will use this application later
 
 ### Step 2: Dump your game
 1. Run Citra
