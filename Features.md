@@ -11,7 +11,7 @@
 | Yokai Drop |    changes the rewards obtained when you beat a yokai  |
 | Experience Curve| changes the experience curve of the yokai (its speed of leveling) |
 | Wait Time |  changes tne wait time |
-| Yokai Evolution |    If the yokai can evolve changes his evolution |
+| Yokai Evolution |    If the yokai can evolve changes his evolution (you can also add new evolution) |
 | Yokai Fusion | If the yokai can be fusionned, changes the result of the fusion |
 | Yokai Soul |   changes the soul of the yokai  |
 | Yokai Attack | changes the attack |
@@ -35,6 +35,7 @@
 | Shop |  Randomize the contents of the shops (be carefull the old price of the items remains the same) |
 | Treasure Box | Randomize the treasure box (only the boxes not the items on the floor)  |
 | Crank-Kai| Randomize crank-kai rewards for all rooms (items and yokai will be random) |
-| Legendary Yokai |  Randomize legendary yokai (you can randomize the yokai that you need to have to get the legendary) |
+| Legendary Yokai |  Randomize legendary yokai (you can randomize the yokai that you need to have to get the legendary, you can also Lock legendary, if lock legendary is enabled you can only make friends with legends via the medalium, they are not befriendable if you meet them in the wild.) |
 | Given Yokai | random the given yokai, some given yokai can't be random because I don't know how to replace them. This option isn't available for ykw2 |
+| Unlock unscoutable yokai | this option allows you to make some yokai befriendable (for ykw1 it's the white yokai and for ykw2 it's the yo-criminals, no this option doesn't allow you to befriend bosses) |
 | Avoid being blocked in the story | this option allows to replace some yokai asked for quest and some baffle board by Jibayan to avoid being blocked in the story |
