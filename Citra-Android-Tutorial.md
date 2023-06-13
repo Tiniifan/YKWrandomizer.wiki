@@ -75,8 +75,12 @@ Replace X with the Title ID of your game, below you will find a table of Title I
 | Yo-Kai Watch 2 Psychic Specter|Europe|00040000001B2900|
 | Yo-Kai Watch 2 Psychic Specter|Oceania|00040000001B2800|
 | Yo-Kai Watch 2 Psychic Specter|US|00040000001B2700|
-| Yo-Kai Watch 3|Europe|00040000001D6800|
-| Yo-Kai Watch 3|US|00040000001D6700|
+| Yo-Kai Watch 3 (English UK)|Europe|00040000001D6800|
+| Yo-Kai Watch 3 (Français)|Europe|00040000001D6900|
+| Yo-Kai Watch 3 (Deutsch)|Europe|00040000001D6A00|
+| Yo-Kai Watch 3 (Italiano)|Europe|00040000001D6B00|
+| Yo-Kai Watch 3 (Español)|Europe|00040000001D6C00|
+| Yo-Kai Watch 3 (English US)|US|00040000001D6700|
 
 10. Click on the X folder
 11. Create "romfs" folder
