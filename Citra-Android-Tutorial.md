@@ -10,7 +10,7 @@ This tutorial is only for the CITRA Android user, if you use a version of Yo-Kai
 ### Step 1 Download Stuff
 1. Download [YKWrandomizer](https://github.com/Tiniifan/YKWrandomizer/releases/download/1.4.0.7/YKWrandomizer.zip)
 2. Download and install Winrar (if you don't have it): https://www.win-rar.com/start.html?&L=0
-3. Extract the whole YKWrandomizer.zip archive with winrar, you get 2 files YKWrandomizer.exe and EndianBitConverter.dll. (**don't move YKWrandomizer.exe without EndianBitConverter.dll**, if YKWrandomizer.exe isn't in the same folder as EndianBitConverter.dll you'll get an error**). We will use this application later
+3. Extract YKWrandomizer.zip archive with winrar, you get 1 file: YKWrandomizer.exe. We will use this application later
 
 ### Dump your game
 1. We will use the citra emulator to dump the game data, download citra here: https://citra-emu.org/
