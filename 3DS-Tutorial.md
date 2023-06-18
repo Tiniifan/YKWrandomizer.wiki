@@ -7,7 +7,7 @@ This tutorial is only for the 3DS user, if you use a version of Yo-Kai Watch 2, 
 ![image](https://github.com/Tiniifan/YKWrandomizer/assets/30804632/d4a6b61d-ca69-412e-97eb-38551318a194)
 
 ### Step 1 Download Stuff
-1. Download [YKWrandomizer](https://github.com/Tiniifan/YKWrandomizer/releases/download/1.4.0.7/YKWrandomizer.zip)
+1. Download [YKWrandomizer](https://github.com/Tiniifan/YKWrandomizer/releases/download/1.4.0.8/YKWrandomizer.zip)
 2. Download and install Winrar (if you don't have it): https://www.win-rar.com/start.html?&L=0
 3. Extract YKWrandomizer.zip archive with winrar, you get 1 file: YKWrandomizer.exe. We will use this application later
 
