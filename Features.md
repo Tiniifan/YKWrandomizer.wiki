@@ -37,5 +37,6 @@
 | Crank-Kai| Randomize crank-kai rewards for all rooms (items and yokai will be random) |
 | Legendary Yokai |  Randomize legendary yokai (you can randomize the yokai that you need to have to get the legendary, you can also Lock legendary, if lock legendary is enabled you can only make friends with legends via the medalium, they are not befriendable if you meet them in the wild.) |
 | Given Yokai | random the given yokai, some given yokai can't be random because I don't know how to replace them. This option isn't available for ykw2 |
-| Unlock unscoutable yokai | this option allows you to make some yokai befriendable (for ykw1 it's the white yokai and for ykw2 it's the yo-criminals, no this option doesn't allow you to befriend bosses) |
+| Unlock unscoutable yokai | this option allows you to make some yokai befriendable (for ykw1 it's the white yokai, for ykw2 it's the yo-criminals and for ykw3 it's some yokai from blaster T mod, zombi yokai and more, no this option doesn't allow you to befriend bosses) |
 | Avoid being blocked in the story | this option allows to replace some yokai asked for quest and some baffle board by Jibayan to avoid being blocked in the story |
+| Force ultra fix story | This option allows you to force the appearance of specific yokai in certain zones for yo-net quests. Activate this option only if you own a random made with an older version and are stuck in a yo-net quest; otherwise, never activate this option and leave fix story activated. | 
