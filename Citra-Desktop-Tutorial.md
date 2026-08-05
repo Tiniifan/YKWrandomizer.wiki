@@ -73,11 +73,11 @@ This tutorial is only for the CITRA Desktop citra, if you use a version of Yo-Ka
 	- if you are on Yo-Kai Watch (3) check that your .fa file is called yw_a.fa if not, rename it to yw_a.fa
 9. Your game is randomized! I'd advise you to make a backup of your save before playing, after which you'll just have to run your game and it will be random.
 
-If your game isn't random after this tutorial, before asking for help on the server check this:
+If your game isn't random after this tutorial, check this:
 1. When you do a right click on your Yo-Kai Watch Game and you select "open mod location" you must have a folder named romfs
 2. In the romfs folder you must have a file called: yw1_a.fa (for YKW1) or yw2_a.fa (for YKW2) or yw_a.fa (for YWK3)
 3. Try to start again from step 5 and check when you replace the files that karameru tells you it has replaced the files, if it tells you 0 files replaced there is a big problem!
-4. If it still doesn't work ask for help [here](https://discord.gg/3wKp5ZxA9N)
+4. If it still doesn't work, try the tutorial again step by step; every step is important—unless it's explicitly stated otherwise, no step should be skipped
 
 ### Additional Information
 - If you want to do another random, you'll have to redo this tutorial.
