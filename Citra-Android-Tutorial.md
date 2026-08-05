@@ -94,10 +94,10 @@ Replace X with the Title ID of your game, below you will find a table of Title I
 16. Disconnect your smartphone and run citra run the game and the game should be randomized
 
 
-If your game isn't random after this tutorial, before asking for help on the server check this:
+If your game isn't random after this tutorial, check this:
 1. On your X folder you you must have a folder named romfs
 2. In the romfs folder you must have a file called: yw1_a.fa (for YKW1) or yw2_a.fa (for YKW2) or yw_a.fa (for YWK3)
-3. If it still doesn't work ask for help [here](https://discord.gg/3wKp5ZxA9N)
+3. If it still doesn't work, try the tutorial again step by step; every step is important—unless it's explicitly stated otherwise, no step should be skipped
 
 ### Additional Information
 - If you want to do another random, you'll have to redo this tutorial.
